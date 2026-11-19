@@ -13,7 +13,7 @@
     "react-dom": "^19.0.0",
     "zod": "^3.24.2"
   },
-  "description": "Apus Industries Ltd — corporate website + admin CRM/CMS (Next.js, MongoDB, Cloudflare R2)",
+  "description": "Apus Industries Ltd \u2014 corporate website + admin CRM/CMS (Next.js, MongoDB, Cloudflare R2)",
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
     "@types/node": "^22.13.0",
